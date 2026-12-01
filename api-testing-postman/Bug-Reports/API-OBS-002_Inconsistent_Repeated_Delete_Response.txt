@@ -1,0 +1,26 @@
+# API-OBS-002: Inconsistent Response for Repeated DELETE Request
+
+**Module:** Booking API
+
+**Endpoint:** DELETE /booking/248
+
+**Test Scenario:** Attempt to delete the same booking multiple times.
+
+**Steps to Reproduce:**
+1. Send a DELETE request for booking ID 248.
+2. Observe the response.
+3. Send another DELETE request using the same booking ID.
+4. Observe the response again.
+
+**Observed Results:**
+- First DELETE: 201 Created
+- Subsequent DELETE attempt: 201 Created on one execution.
+- Subsequent DELETE attempt: 405 Method Not Allowed on another execution.
+
+**Expected Result:** The API should behave consistently according to its documented contract when a booking has already been deleted.
+
+**Observation:** Different HTTP status codes were returned across repeated attempts.
+
+**Status:** Requires further investigation.
+
+**Note:** This is an observed inconsistency, not yet a confirmed defect.

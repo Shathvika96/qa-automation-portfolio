@@ -1,0 +1,13 @@
+# API Test Execution – Non-Existing Booking
+
+**Test:** GET - Retrieve Non-Existing Booking
+
+**Endpoint:** GET /booking/999999999
+
+**Observed Results:**
+- Status Code: 404 Not Found
+- Response: Booking not found
+
+**Test Result:** Passed
+
+**Conclusion:** The API correctly returned 404 when requesting a booking ID that does not exist.

@@ -1,0 +1,22 @@
+# BUG-001: Missing Firstname Returns 500 Internal Server Error
+
+**Module:** Booking API
+
+**Endpoint:** POST /booking
+
+**Test Scenario:** Submit a booking request without the firstname field.
+
+**Steps to Reproduce:**
+1. Send a POST request to /booking.
+2. Remove the firstname field from the JSON request body.
+3. Submit the request.
+
+**Expected Result:**
+The API should handle the missing required field gracefully and return an appropriate client error response.
+
+**Actual Result:**
+The API returns 500 Internal Server Error.
+
+**Severity:** To be assessed based on the API requirements and impact.
+
+**Status:** Observed – Further investigation required.

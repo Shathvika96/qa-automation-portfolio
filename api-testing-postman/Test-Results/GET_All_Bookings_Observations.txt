@@ -1,0 +1,16 @@
+# API Test Execution – GET All Bookings
+
+**Test:** GET - Retrieve All Bookings
+
+**Endpoint:** `https://restful-booker.herokuapp.com/booking`
+
+**Method:** GET
+
+**Observed Results:**
+- Status Code: 200 OK
+- Response Format: JSON
+- Booking ID Field: `bookingid`
+- Booking ID Data Type: Number
+- Content-Type: `application/json; charset=utf-8`
+
+**Initial Result:** Successful response received. Further response validation is required.
